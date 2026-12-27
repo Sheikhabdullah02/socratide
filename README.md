@@ -1,4 +1,4 @@
-# Socratide
+# Socratide: a Python tutor that gives hints before answers
 
 A Python tutor that gives hints before answers. Ask about your notes and it starts with a nudge. Ask again and the hint gets stronger.
 
